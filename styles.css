@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Anton&display=swap');
+
+:root {
+    --roxo-neon: #8A2BE2;
+    --roxo-escuro: #2c003e;
+    --dourado: #FFD700;
+    --preto: #0a0a0a;
+    --cinza: #1c1c1c;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--preto);
+    color: white;
+}
+
+header {
+    background-color: var(--preto);
+    border-bottom: 2px solid var(--roxo-neon);
+}
+
+.nav-link {
+    color: var(--dourado);
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--roxo-neon);
+    text-shadow: 0 0 8px var(--roxo-neon);
+}
+
+.inicio-fundo {
+    background-image: url('img/fundo-neon.jpg'); /* troque por um fundo de palco/neon */
+    background-size: cover;
+    background-position: center;
+    border-radius: 40px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+    box-shadow: 0 0 25px var(--roxo-neon);
+    position: relative;
+}
+
+.img-inicio {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 40rem;
+    max-width: 100%;
+    filter: drop-shadow(0 0 12px var(--dourado));
+}
+
+.esquerda-conteudo h1 {
+    font-family: 'Anton', sans-serif;
+    text-transform: uppercase;
+    text-shadow: 0 0 15px var(--roxo-neon);
+}
+
+.botao-inicio {
+    background: linear-gradient(90deg, var(--roxo-neon), var(--dourado));
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-inicio:hover {
+    box-shadow: 0 0 20px var(--dourado);
+    transform: scale(1.05);
+}
+
+#historia {
+    background: var(--cinza);
+    border-radius: 20px;
+    padding: 4rem 2rem;
+    box-shadow: 0 0 20px var(--roxo-neon);
+}
+
+#historia h2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.8em;
+    color: var(--dourado);
+    text-shadow: 0 0 10px var(--roxo-neon);
+}
+
+#galeria {
+    background-color: var(--preto);
+    padding: 5rem 0;
+}
+
+#galeria h2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.5em;
+    color: var(--roxo-neon);
+    text-shadow: 0 0 12px var(--roxo-neon);
+}
+
+#galeria img {
+    box-shadow: 0 0 15px var(--dourado);
+    transition: 0.3s;
+}
+
+#galeria img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px var(--roxo-neon);
+}
+
+#contato {
+    background: linear-gradient(135deg, var(--roxo-escuro), var(--preto));
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: #111;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 0 20px var(--roxo-neon);
+}
+
+.formulario h2 {
+    color: var(--dourado);
+    font-family: 'Anton', sans-serif;
+    text-shadow: 0 0 10px var(--roxo-neon);
+}
+
+.formulario button {
+    background: linear-gradient(90deg, var(--roxo-neon), var(--dourado));
+    border: none;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;
+}
+
+.formulario button:hover {
+    box-shadow: 0 0 20px var(--roxo-neon);
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: var(--preto);
+    border-top: 2px solid var(--roxo-neon);
+    color: var(--dourado);
+}
+
+footer i {
+    font-size: 1.5rem;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+footer i:hover {
+    color: var(--roxo-neon);
+    text-shadow: 0 0 8px var(--roxo-neon);
+}
+
+/* Acessibilidade */
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+}
+.apresenta-lista {
+    display: none;
+}
